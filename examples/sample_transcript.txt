@@ -1,0 +1,89 @@
+1. Patient (John Smith):
+Hi Doctor, I've been having some chest pain lately and it's making me nervous.
+
+2. Doctor (Dr. Lawrence):
+You did the right thing coming in, John. Chest pain always deserves attention. Tell me more — what kind of pain is it?
+
+3. Patient (John Smith):
+It's like a tightness across the center of my chest. Not really sharp, more like pressure.
+
+4. Doctor:
+Pressure-type pain is important to note. When does it usually happen? At rest, during activity, after eating, or randomly?
+
+5. Patient:
+Mostly when I'm walking fast or climbing stairs. It goes away when I stop.
+
+6. Doctor:
+That pattern makes me think about exertional strain on the heart. Do you get short of breath at the same time?
+
+7. Patient:
+A little, yeah. Nothing extreme but noticeable.
+
+8. Doctor:
+Any dizziness, nausea, or sweating when this happens?
+
+9. Patient:
+No nausea or dizziness. Maybe a little sweaty but that could just be from walking.
+
+10. Doctor:
+Fair enough. Has this been happening for days, weeks, or longer?
+
+11. Patient:
+About a week and a half now.
+
+12. Doctor:
+Did anything change during that time? New stress, diet changes, more physical activity, less sleep?
+
+13. Patient:
+Work has been crazy and I've been skipping meals sometimes. Also drinking more coffee than usual.
+
+14. Doctor:
+Stress, caffeine, and uneven meals can definitely play into symptoms — not always dangerous, but they matter. Do you ever feel anxious before the chest pain starts?
+
+15. Patient:
+No, usually the pain comes first, then I get anxious because it scares me.
+
+16. Doctor:
+That's a helpful distinction. Anxiety triggered by pain is different from anxiety causing pain. Any family history of heart problems?
+
+17. Patient:
+My dad had high cholesterol and my mom has high blood pressure.
+
+18. Doctor:
+That does raise the risk profile a bit, but not in a certainty kind of way. Do you smoke or drink?
+
+19. Patient:
+I don't smoke. I drink maybe once or twice on weekends.
+
+20. Doctor:
+Good. Smoking would have pushed us toward a more urgent evaluation. We'll still be thorough. How's your sleep lately?
+
+21. Patient:
+Pretty bad. I toss around a lot and wake up feeling tired even after 7–8 hours.
+
+22. Doctor:
+Sleep issues can amplify fatigue, stress, heart strain, and even breathing patterns. Has anyone told you that you snore?
+
+23. Patient:
+Yeah, my girlfriend says I snore a lot.
+
+24. Doctor:
+Interesting. Snoring plus fatigue can point toward sleep apnea, which can increase blood pressure and heart workload. But we won't jump to conclusions yet.
+
+25. Patient:
+Is this sounding serious, doctor?
+
+26. Doctor:
+I wouldn't say serious — I'd say important. You're young enough that we're thinking in preventive terms, not emergency terms. But chest pressure on exertion deserves tests to rule out heart involvement.
+
+27. Patient:
+What tests do I need?
+
+28. Doctor:
+We'll start with bloodwork — cholesterol, thyroid levels, blood count, vitamin levels — and an ECG. Depending on those results, maybe a stress test afterward.
+
+29. Patient:
+Okay, let's do that. I just want to be sure nothing bad is happening.
+
+30. Doctor:
+That's a healthy mindset, John. Preventive medicine is always better than crisis medicine.
